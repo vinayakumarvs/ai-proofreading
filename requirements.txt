@@ -1,0 +1,14 @@
+# Core dependencies for AI Proofreading MCP Server and Streamlit UI
+
+# MCP Server dependencies
+mcp>=1.0.0
+
+# Streamlit UI dependencies
+streamlit>=1.28.0
+
+# Additional utilities (difflib is built into Python)
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
